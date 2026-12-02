@@ -59,6 +59,7 @@
   - [neditor](https://github.com/notadd/neditor) ★ 1874 - 基于 ueditor 的更现代的 RTF 编辑器，支持 HTTPS。
   - [vue-editor-js](https://github.com/ChangJoo-Park/vue-editor-js) ★ 362 - Vue.js 的 editor.js 包装器组件
   - [iview-editor](https://github.com/iview/iview-editor) ★ 220 - iView Editor 是基于 iView 的 markdown 编辑器，支持上传图片（可集成七牛等服务），支持全屏实时编辑预览。
+  - [GoTipe Vue](https://github.com/veniameen/gotipe/tree/main/packages/vue) ★ 0 - GoTipe 的 Vue 3 适配器和文档渲染组件。内核和适配器采用 MIT 许可；现成编辑器 UI 和主题另行采用商业许可。
 - react
   - [tiptap](https://github.com/heyscrumpy/tiptap) ★ 39179 - 面向 web 技术人员的无头富文本编辑器框架。
   - [slate](https://github.com/ianstormtaylor/slate) ★ 31752 - 一个完全可定制的框架，用于构建富文本编辑器。

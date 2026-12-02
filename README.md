@@ -59,6 +59,7 @@
   - [neditor](https://github.com/notadd/neditor) ★ 1874 - A more modern rich text editor based on ueditor, supporting HTTPS.
   - [vue-editor-js](https://github.com/ChangJoo-Park/vue-editor-js) ★ 362 - editor.js wrapper component for Vue.js
   - [iview-editor](https://github.com/iview/iview-editor) ★ 220 - iView Editor.
+  - [GoTipe Vue](https://github.com/veniameen/gotipe/tree/main/packages/vue) ★ 0 - Vue 3 adapter and document renderer for GoTipe. Core and adapter are MIT; ready-made UI and themes have separate commercial licenses.
 - react
   - [tiptap](https://github.com/heyscrumpy/tiptap) ★ 39179 - The headless rich text editor framework for web artisans.
   - [slate](https://github.com/ianstormtaylor/slate) ★ 31752 - A completely customizable framework for building rich text editors.
