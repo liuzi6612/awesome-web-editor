@@ -52,6 +52,7 @@
   - [wangEditor-next](https://github.com/wangeditor-next/wangEditor-next) ★ 862 - wangEditor-next —— rich text editor, based on slate.js.
   - [hugerte](https://github.com/hugerte/hugerte) ★ 643 - MIT-licensed fork of TinyMCE, the world's #1 JavaScript library for rich text editing, which switched from MIT to a GPL-or-pay license model in its latest version.
   - [lake](https://github.com/lakejs/lake) ★ 87 - A rich text editor for the web.
+  - [Blok](https://github.com/JackUait/blok) ★ 66 - A headless, block-based rich text editor in the style of Notion. Saves content as JSON blocks and has live collaboration built in. React, Vue and Angular packages.
 - vue.js
   - [tiptap](https://github.com/heyscrumpy/tiptap) ★ 39276 - The headless rich text editor framework for web artisans.
   - [vue-quill-editor](https://github.com/surmon-china/vue-quill-editor) ★ 7383 - Quill editor component for Vue, support SPA and SSR.

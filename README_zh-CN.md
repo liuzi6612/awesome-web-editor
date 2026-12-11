@@ -52,6 +52,7 @@
   - [wangEditor-next](https://github.com/wangeditor-next/wangEditor-next) ★ 862 - wangEditor-next —— 基于 slate.js 的富文本编辑器。
   - [hugerte](https://github.com/hugerte/hugerte) ★ 643 - TinyMCE的MIT许可的分支，TinyMCE是全球排名第一的富文本编辑JavaScript库，其最新版本已从MIT许可切换至GPL或付费许可模式。
   - [lake](https://github.com/lakejs/lake) ★ 87 - 一个网页版富文本编辑器。
+  - [Blok](https://github.com/JackUait/blok) ★ 66 - 一个 Notion 风格的无头块编辑器，内容以 JSON 块保存，内置实时协作，提供 React、Vue 和 Angular 组件。
 - vue.js
   - [tiptap](https://github.com/heyscrumpy/tiptap) ★ 39276 - 面向 web 技术人员的无头富文本编辑器框架。
   - [vue-quill-editor](https://github.com/surmon-china/vue-quill-editor) ★ 7383 - Vue 的 Quill 编辑器组件，支持 SPA 和 SSR.
