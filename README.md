@@ -182,6 +182,8 @@
   - [imove](https://github.com/imgcook/imove) ★ 3714 - Move your mouse, generate code from flow chart.
   - [GGEditor](https://github.com/alibaba/GGEditor) ★ 3400 - A visual graph editor based on G6 and React.
   - [micro-design-editor](https://github.com/liuzi6612/micro-design-editor) - Micro page editing component for react.
+- Svelte
+  - [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) ★ 8 - Open-source browser-based 2D/3D architectural floor plan CAD editor built with Svelte 5 and Three.js.
 
 ## SVG editor
 

@@ -182,6 +182,8 @@
   - [imove](https://github.com/imgcook/imove) ★ 3714 - iMove 是一个逻辑可复用的，面向函数的，流程可视化的 JavaScript 工具库。
   - [GGEditor](https://github.com/alibaba/GGEditor) ★ 3400 - 基于 G6 和 React 的可视化图形编辑器。
   - [micro-design-editor](https://github.com/liuzi6612/micro-design-editor) - React 用于响应的微页面编辑组件。
+- Svelte
+  - [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) ★ 8 - 基于 Svelte 5 和 Three.js 构建的开源浏览器 2D/3D 建筑平面图 CAD 编辑器。
 
 ## SVG 编辑器
 
