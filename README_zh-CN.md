@@ -52,7 +52,7 @@
   - [wangEditor-next](https://github.com/wangeditor-next/wangEditor-next) ★ 863 - wangEditor-next —— 基于 slate.js 的富文本编辑器。
   - [hugerte](https://github.com/hugerte/hugerte) ★ 648 - TinyMCE的MIT许可的分支，TinyMCE是全球排名第一的富文本编辑JavaScript库，其最新版本已从MIT许可切换至GPL或付费许可模式。
   - [lake](https://github.com/lakejs/lake) ★ 87 - 一个网页版富文本编辑器。
-  - [Blok](https://github.com/JackUait/blok) ★ 66 - 一个 Notion 风格的无头块编辑器，内容以 JSON 块保存，内置实时协作，提供 React、Vue 和 Angular 组件。
+  - [Blok](https://github.com/JackUait/blok) ★ 73 - 一个 Notion 风格的无头块编辑器，内容以 JSON 块保存，内置实时协作，提供 React、Vue 和 Angular 组件。
 - vue.js
   - [tiptap](https://github.com/heyscrumpy/tiptap) ★ 39350 - 面向 web 技术人员的无头富文本编辑器框架。
   - [vue-quill-editor](https://github.com/surmon-china/vue-quill-editor) ★ 7381 - Vue 的 Quill 编辑器组件，支持 SPA 和 SSR.
@@ -178,7 +178,7 @@
   - [grapesjs](https://github.com/GrapesJS/grapesjs) ★ 26534 - 可嵌入的拖放构建器。
   - [VvvebJs](https://github.com/givanz/VvvebJs) ★ 8755 - 拖放网站构建器 javascript 库。
 - React
-  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137756 - 虚拟白板，用于绘制手绘的示意图。
+  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137757 - 虚拟白板，用于绘制手绘的示意图。
   - [react-email-editor](https://github.com/unlayer/react-email-editor) ★ 5266 - 用于 React.js 的拖放式电子邮件编辑器组件。
   - [imove](https://github.com/imgcook/imove) ★ 3714 - iMove 是一个逻辑可复用的，面向函数的，流程可视化的 JavaScript 工具库。
   - [GGEditor](https://github.com/alibaba/GGEditor) ★ 3399 - 基于 G6 和 React 的可视化图形编辑器。

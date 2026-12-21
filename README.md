@@ -53,7 +53,7 @@
   - [wangEditor-next](https://github.com/wangeditor-next/wangEditor-next) ★ 863 - wangEditor-next —— rich text editor, based on slate.js.
   - [hugerte](https://github.com/hugerte/hugerte) ★ 648 - MIT-licensed fork of TinyMCE, the world's #1 JavaScript library for rich text editing, which switched from MIT to a GPL-or-pay license model in its latest version.
   - [lake](https://github.com/lakejs/lake) ★ 87 - A rich text editor for the web.
-  - [Blok](https://github.com/JackUait/blok) ★ 66 - A headless, block-based rich text editor in the style of Notion. Saves content as JSON blocks and has live collaboration built in. React, Vue and Angular packages.
+  - [Blok](https://github.com/JackUait/blok) ★ 73 - A headless, block-based rich text editor in the style of Notion. Saves content as JSON blocks and has live collaboration built in. React, Vue and Angular packages.
 - vue.js
   - [tiptap](https://github.com/heyscrumpy/tiptap) ★ 39350 - The headless rich text editor framework for web artisans.
   - [vue-quill-editor](https://github.com/surmon-china/vue-quill-editor) ★ 7381 - Quill editor component for Vue, support SPA and SSR.
@@ -179,7 +179,7 @@
   - [grapesjs](https://github.com/GrapesJS/grapesjs) ★ 26534 - The embeddable drag-and-drop builder.
   - [VvvebJs](https://github.com/givanz/VvvebJs) ★ 8755 - Drag and drop website builder javascript library.
 - React
-  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137756 - Virtual whiteboard for sketching hand-drawn like diagrams.
+  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137757 - Virtual whiteboard for sketching hand-drawn like diagrams.
   - [react-email-editor](https://github.com/unlayer/react-email-editor) ★ 5266 - Drag-n-Drop Email Editor Component for React.js.
   - [imove](https://github.com/imgcook/imove) ★ 3714 - Move your mouse, generate code from flow chart.
   - [GGEditor](https://github.com/alibaba/GGEditor) ★ 3399 - A visual graph editor based on G6 and React.
