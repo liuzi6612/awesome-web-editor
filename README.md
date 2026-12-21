@@ -33,6 +33,7 @@
   - [medium-editor](https://github.com/yabwe/medium-editor) ★ 16087 - Medium.com WYSIWYG editor clone. Uses contenteditable API to implement a rich text solution.
   - [pell](https://github.com/jaredreich/pell) ★ 12038 - the simplest and smallest WYSIWYG text editor for web, with no dependencies.
   - [ckeditor5](https://github.com/ckeditor/ckeditor5) ★ 10521 - Development environment for CKEditor 5 – the best browser-based rich text editor.
+  - [BlockNote](https://github.com/TypeCellOS/BlockNote) ★ 10452 - A block-based React rich text editor. ([Demo](https://www.blocknotejs.org/examples))
   - [prosemirror](https://github.com/ProseMirror/prosemirror) ★ 8683 - The ProseMirror WYSIWYM editor.
   - [ueditor](https://github.com/fex-team/ueditor) ★ 6745 - Baidu rich text.
   - [wysihtml5](https://github.com/xing/wysihtml5) ★ 6432 - Open source rich text editor based on HTML5 and the progressive-enhancement approach. Uses a sophisticated security concept and aims to generate fully valid HTML5 markup by preventing unmaintainable tag soups and inline styles.
