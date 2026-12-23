@@ -71,6 +71,7 @@
   - [alloy-editor](https://github.com/liferay/alloy-editor/) ★ 1406 - 基于 CKEditor 的 WYSIWYG 编辑器，具有完全重写的 UI。
   - [dante2](https://github.com/michelson/dante2) ★ 907 - 在 draft-js 中完全重写了 dante 编辑器。
   - [bangle.dev](https://github.com/bangle-io/bangle.dev) ★ 679 - 丰富的文本编辑器工具集合，可用于构建您的下一个 Google 文档克隆。
+  - [heroui-editor](https://github.com/tszones/heroui-editor) ★ 1 - 用 Lexical 和 HeroUI v3 组件构建的 React 块编辑器，支持表格、评论和修改建议。
 - jQuery
   - [summernote](https://github.com/summernote/summernote) ★ 11837 - 超级简单的所见即所得编辑器，Summernote 基于 jQuery 构建。
   - [bootstrap-wysiwyg](https://github.com/mindmup/bootstrap-wysiwyg/) ★ 5497 - 微小的 Bootstrap WYSIWYG 编辑器
