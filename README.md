@@ -37,7 +37,7 @@
   - [prosemirror](https://github.com/ProseMirror/prosemirror) ★ 8683 - The ProseMirror WYSIWYM editor.
   - [ueditor](https://github.com/fex-team/ueditor) ★ 6744 - Baidu rich text.
   - [wysihtml5](https://github.com/xing/wysihtml5) ★ 6431 - Open source rich text editor based on HTML5 and the progressive-enhancement approach. Uses a sophisticated security concept and aims to generate fully valid HTML5 markup by preventing unmaintainable tag soups and inline styles.
-  - [canvas-editor](https://github.com/Hufe921/canvas-editor) ★ 5294 - rich text editor by canvas/svg.
+  - [canvas-editor](https://github.com/Hufe921/canvas-editor) ★ 5295 - rich text editor by canvas/svg.
   - [simditor](https://github.com/mycolorway/simditor) ★ 4994 - An Easy and Fast WYSIWYG Editor.
   - [Squire](https://github.com/neilj/Squire) ★ 4935 - Squire is an HTML5 rich text editor, which provides powerful cross-browser normalisation, whilst being supremely lightweight and flexible. It is built for the present and the future, and as such does not support truly ancient browsers. It should work fine back to around Opera 12, Firefox 3.5, Safari 5, Chrome 9 and IE9.
   - [pen](https://github.com/sofish/pen) ★ 4785 - enjoy live editing (+markdown).
@@ -96,7 +96,7 @@
   - [stackedit.js](https://github.com/benweet/stackedit.js) ★ 1165 - Add StackEdit to any website.
   - [md4x](https://github.com/unjs/md4x) ★ 421 - Fast and small markdown parser and renderer.
 - jQuery
-  - [editor.md](https://github.com/pandao/editor.md) ★ 14304 - The open source embeddable online markdown editor (component).
+  - [editor.md](https://github.com/pandao/editor.md) ★ 14305 - The open source embeddable online markdown editor (component).
 - vue.js
   - [milkdown](https://github.com/Saul-Mirone/milkdown) ★ 12151 - Plugin driven WYSIWYG markdown editor framework.
   - [mavonEditor](https://github.com/hinesboy/mavonEditor) ★ 6545 - A markdown editor based on Vue that supports a variety of personalized features.
@@ -177,11 +177,11 @@
 ## Design editor
 
 - Pure JavaScript
-  - [grapesjs](https://github.com/GrapesJS/grapesjs) ★ 26537 - The embeddable drag-and-drop builder.
+  - [grapesjs](https://github.com/GrapesJS/grapesjs) ★ 26536 - The embeddable drag-and-drop builder.
   - [VvvebJs](https://github.com/givanz/VvvebJs) ★ 8757 - Drag and drop website builder javascript library.
 - React
-  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137947 - Virtual whiteboard for sketching hand-drawn like diagrams.
-  - [react-email-editor](https://github.com/unlayer/react-email-editor) ★ 5267 - Drag-n-Drop Email Editor Component for React.js.
+  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137949 - Virtual whiteboard for sketching hand-drawn like diagrams.
+  - [react-email-editor](https://github.com/unlayer/react-email-editor) ★ 5268 - Drag-n-Drop Email Editor Component for React.js.
   - [imove](https://github.com/imgcook/imove) ★ 3712 - Move your mouse, generate code from flow chart.
   - [GGEditor](https://github.com/alibaba/GGEditor) ★ 3399 - A visual graph editor based on G6 and React.
   - [micro-design-editor](https://github.com/liuzi6612/micro-design-editor) - Micro page editing component for react.

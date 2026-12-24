@@ -36,7 +36,7 @@
   - [prosemirror](https://github.com/ProseMirror/prosemirror) ★ 8683 - ProseMirror 所见即所得编辑器。
   - [ueditor](https://github.com/fex-team/ueditor) ★ 6744 - 百度富文本编辑器.
   - [wysihtml5](https://github.com/xing/wysihtml5) ★ 6431 - 基于 HTML5 和渐进增强方法的开源富文本编辑器。 使用复杂的安全性概念，旨在通过防止无法维护的标签内容和内联样式来生成完全有效的 HTML5 标记。
-  - [canvas-editor](https://github.com/Hufe921/canvas-editor) ★ 5294 - canvas/svg 的富文本编辑器。
+  - [canvas-editor](https://github.com/Hufe921/canvas-editor) ★ 5295 - canvas/svg 的富文本编辑器。
   - [simditor](https://github.com/mycolorway/simditor) ★ 4994 - 便捷的所见即所得编辑器。
   - [Squire](https://github.com/neilj/Squire) ★ 4935 - Squire 是 HTML5 富文本编辑器，可提供强大的跨浏览器标准化功能，同时又轻巧又灵活。 它是为现在和将来构建的，因此不支持真正的古老浏览器。 它应该可以在 Opera 12，Firefox 3.5，Safari 5，Chrome 9 和 IE9 周围正常工作。
   - [pen](https://github.com/sofish/pen) ★ 4785 - 享受实时编辑 (+markdown).
@@ -95,7 +95,7 @@
   - [stackedit.js](https://github.com/benweet/stackedit.js) ★ 1165 - 将 StackEdit 添加到任何网站。
   - [md4x](https://github.com/unjs/md4x) ★ 421 - 快速且小巧的 Markdown 解析器和渲染器。
 - jQuery
-  - [editor.md](https://github.com/pandao/editor.md) ★ 14304 - 开源可嵌入在线 Markdown 编辑器（组件）。
+  - [editor.md](https://github.com/pandao/editor.md) ★ 14305 - 开源可嵌入在线 Markdown 编辑器（组件）。
 - vue.js
   - [milkdown](https://github.com/Saul-Mirone/milkdown) ★ 12151 - 插件驱动的所见即所得的 Markdown 编辑器框架。
   - [mavonEditor](https://github.com/hinesboy/mavonEditor) ★ 6545 - 基于 Vue 的 markdown 编辑器，支持多种个性化功能。
@@ -176,11 +176,11 @@
 ## 设计编辑器
 
 - 纯 JavaScript
-  - [grapesjs](https://github.com/GrapesJS/grapesjs) ★ 26537 - 可嵌入的拖放构建器。
+  - [grapesjs](https://github.com/GrapesJS/grapesjs) ★ 26536 - 可嵌入的拖放构建器。
   - [VvvebJs](https://github.com/givanz/VvvebJs) ★ 8757 - 拖放网站构建器 javascript 库。
 - React
-  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137947 - 虚拟白板，用于绘制手绘的示意图。
-  - [react-email-editor](https://github.com/unlayer/react-email-editor) ★ 5267 - 用于 React.js 的拖放式电子邮件编辑器组件。
+  - [Excalidraw](https://github.com/excalidraw/excalidraw) ★ 137949 - 虚拟白板，用于绘制手绘的示意图。
+  - [react-email-editor](https://github.com/unlayer/react-email-editor) ★ 5268 - 用于 React.js 的拖放式电子邮件编辑器组件。
   - [imove](https://github.com/imgcook/imove) ★ 3712 - iMove 是一个逻辑可复用的，面向函数的，流程可视化的 JavaScript 工具库。
   - [GGEditor](https://github.com/alibaba/GGEditor) ★ 3399 - 基于 G6 和 React 的可视化图形编辑器。
   - [micro-design-editor](https://github.com/liuzi6612/micro-design-editor) - React 用于响应的微页面编辑组件。
