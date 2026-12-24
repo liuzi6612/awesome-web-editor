@@ -72,6 +72,7 @@
   - [alloy-editor](https://github.com/liferay/alloy-editor/) ★ 1405 - WYSIWYG editor based on CKEditor with completely rewritten UI.
   - [dante2](https://github.com/michelson/dante2) ★ 907 - A complete rewrite of dante editor in draft-js.
   - [bangle.dev](https://github.com/bangle-io/bangle.dev) ★ 679 - A collection of rich text editor tools to build your next Google doc clone.
+  - [heroui-editor](https://github.com/tszones/heroui-editor) ★ 1 - Block editor for React built with Lexical and HeroUI v3 components, with tables, comments and suggested changes.
 - jQuery
   - [summernote](https://github.com/summernote/summernote) ★ 11832 - Super simple WYSIWYG editor, Summernote is built on jQuery.
   - [bootstrap-wysiwyg](https://github.com/mindmup/bootstrap-wysiwyg/) ★ 5497 - Tiny bootstrap-compatible WISWYG rich text editor
