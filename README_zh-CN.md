@@ -33,6 +33,7 @@
   - [medium-editor](https://github.com/yabwe/medium-editor) ★ 16084 - Medium.com 所见即所得的编辑器克隆。 使用 contenteditable API 来实现富文本解决方案。
   - [pell](https://github.com/jaredreich/pell) ★ 12035 - 用于网络的最简单，最小的 WYSIWYG 文本编辑器，没有依赖项。
   - [ckeditor5](https://github.com/ckeditor/ckeditor5) ★ 10518 - CKEditor 5 的开发环境–最好的基于浏览器的富文本编辑器。
+  - [BlockNote](https://github.com/TypeCellOS/BlockNote) ★ 10458 - 一个基于区块的React富文本编辑器。 ([Demo](https://www.blocknotejs.org/examples))
   - [prosemirror](https://github.com/ProseMirror/prosemirror) ★ 8683 - ProseMirror 所见即所得编辑器。
   - [ueditor](https://github.com/fex-team/ueditor) ★ 6744 - 百度富文本编辑器.
   - [wysihtml5](https://github.com/xing/wysihtml5) ★ 6431 - 基于 HTML5 和渐进增强方法的开源富文本编辑器。 使用复杂的安全性概念，旨在通过防止无法维护的标签内容和内联样式来生成完全有效的 HTML5 标记。
